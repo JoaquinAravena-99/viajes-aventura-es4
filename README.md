@@ -1,8 +1,8 @@
 # Viajes Aventura — Sistema de Gestión Turística
 
-**Asignatura:** Programación Orientada a Objeto Seguro (TI3021) — INACAP  
+**Asignatura:** Programación Orientada a Objeto Seguro (TI3021) — INACAP - Sede San Pedro de la Paz
 **Evaluación:** Evaluación Sumativa 4 (ES4 - Unidad Integradora)  
-
+**Docente:** Nilson Guerra Cabeza
 ---
 
 ## Descripción del Proyecto
@@ -14,9 +14,7 @@ Solución de software desarrollada en **Python** bajo el paradigma de Programaci
 
 | Integrante | Rol en el Equipo | Responsabilidades Principales |
 | :--- | :--- | :--- |
-| **[Nombre Integrante 1]** | **Líder de Proyecto / Scrum Master** | Coordinación general, gestión del Product/Sprint Backlog, revisión de Pull Requests y arquitectura base. |
-| **[Nombre Integrante 2]** | **Desarrollador Backend & Persistencia** | Modelado UML/BPMN, diseño de base de datos, capa DAO y operaciones CRUD. |
-| **[Nombre Integrante 3]** | **Especialista en Seguridad & QA** | Implementación de hashing (`bcrypt`), control de acceso por roles (RBAC), sanitización de entradas y pruebas. |
+| **Joaquín Aravena** | **Líder de Proyecto / Full Stack & Seguridad** | Coordinación general, modelado UML/BPMN, diseño de base de datos SQLite, capa DAO/CRUD, implementación de hashing (`bcrypt`), control de acceso por roles (RBAC), sanitización de entradas y pruebas. |
 
 ---
 
